@@ -2,7 +2,7 @@
 # Core Minecraft dependencies
 authlib = "6.0.54"
 brigadier = "1.3.10"
-paper = "1.21.11-R0.1-SNAPSHOT"
+paper = "26.3.build.273-stable"
 packetEvents = "2.12.1"
 
 # External "hooks" or plugins that we might interact with
