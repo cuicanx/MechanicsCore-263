@@ -2,7 +2,7 @@ import xyz.jpenilla.resourcefactory.paper.PaperPluginYaml
 
 plugins {
     `java-library`
-    id("com.gradleup.shadow") version "8.3.9"
+    id("com.gradleup.shadow") version "9.6.1"
     id("xyz.jpenilla.resource-factory-paper-convention") version "1.3.1"
 }
 
